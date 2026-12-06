@@ -11,7 +11,10 @@ A tiny block was born in Super Block World, where size is everything. The Block 
 - **Morph.** After the Level 10 boss you stop growing and start changing shape. There are six forms (Spike, Mirror, Magnet, Prism, Phase, Titan), each with a passive and an active ability. Unlock them with ◆ shards from missions and bosses.
 - **Fuse.** From Level 5, merge two stored power-ups into a stronger one. After the first boss, fuse two fusions into the **SUPER BLOCK** ultimate.
 - **Missions.** Every level has two optional missions that pay out shards.
-- **Worlds.** Ten hand-made worlds, each with its own look and boss, then endless generated worlds after that.
+- **Worlds.** Twenty hand-made worlds, each with its own scenery, weather and boss: the ten worlds on the way home to Super Block World (Levels 1–100), then ten more beyond the castle walls (Levels 101–200: Cloudtop Kingdom, Canopy Jungle, Obsidian Forge, Aurora Tundra, Pixel Metropolis, Midnight Abyss, Clockwork Spire, Sugarloaf Hills, Moonlit Oasis and Star Forge). After that, worlds are generated forever. The map lets you peek at the next world before you get there.
+- **Layouts and blocks.** Thirty level layouts (from pyramids to rockets, skulls and lightning bolts). New block types keep arriving: tough, bombs, cannons, splitters, steel, ghosts, **drifters** (a row that slides side to side, from Level 31) and **healers** (green cross: they mend themselves if left alone, from Level 51).
+- **Look.** Choose **Sleek** (the default: neon rims, glowing visors and block cores) or **Cute** (cartoon eyes and faces) on the title screen.
+- **Big moments.** Combo callouts (ON FIRE, UNSTOPPABLE, BLOCKBUSTER, LEGENDARY, MEGA COMBO, ABSOLUTE UNIT), a short freeze-frame on big hits, one-liners from Blockling at the start of each level, and a taunt from every boss.
 
 The game opens with an animated story: Blockling is born in Super Block World, gets kicked out by the Block King for being too small, crash-lands in the Exile Plains, and sets off home. You can watch it again from the title screen.
 
