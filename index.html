@@ -63,6 +63,8 @@ a.ghost:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .made-by{display:flex;align-items:center;gap:calc(var(--u)*8);margin:0;font-size:calc(var(--u)*12);color:var(--muted)}
 .made-by img{width:calc(var(--u)*24);height:calc(var(--u)*24)}
 .made-by b{font-weight:600;color:var(--ink)}
+.made-by a{display:inline-flex;align-items:center;gap:calc(var(--u)*8);padding:calc(var(--u)*8);margin:calc(var(--u)*-8);color:inherit}
+.made-by a:focus-visible{outline:3px solid var(--gold);outline-offset:-4px}
 .lb{display:flex;flex-direction:column;gap:calc(var(--u)*6);width:100%;box-sizing:border-box}
 .unlock,.card,.list li,.stats div{box-sizing:border-box}
 .lb:empty{display:none}
@@ -1788,7 +1790,7 @@ function titleScreen(){
     </div>
     <div class="row" style="gap:calc(var(--u)*4)">${HOME_URL?`<a class="ghost" href="${esc(HOME_URL)}">‹ All games</a>`:''}<button class="ghost" data-act="watchstory">Story</button><button class="ghost" data-act="look">Look: ${sleekLook()?'Sleek':'Cute'}</button><button class="ghost" data-act="sound">Sound: ${save.sound?'on':'off'}</button></div>
     ${accountLine()}
-    <p class="made-by">Made by <img src="${NORTHPIX_MARK}" alt="" width="24" height="24"> <b>NorthPix Design</b></p>
+    <p class="made-by">Made by <a href="https://northpixdesign.com" target="_blank" rel="noopener"><img src="${NORTHPIX_MARK}" alt="" width="24" height="24"> <b>NorthPix Design</b></a></p>
     <div style="height:calc(var(--u)*100)"></div>
   </div>`);
 }
